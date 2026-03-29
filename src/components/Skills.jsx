@@ -1,8 +1,8 @@
 import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Lenis from "lenis";
 import { Code, Monitor, Server, Database, GitBranch, Terminal } from "lucide-react";
-
 gsap.registerPlugin(ScrollTrigger);
 
 const skillsData = [
